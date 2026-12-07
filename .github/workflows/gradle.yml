@@ -34,4 +34,4 @@ jobs:
           cat sut.log
 
       - name: Build and Test with Gradle
-        run: ./gradlew test
+        run: exit 1
